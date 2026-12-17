@@ -1782,5 +1782,7 @@ Remember to update _globalvars/traits.dm if you're adding/removing/renaming trai
 #define TRAIT_FLOCKISH_EAVESDROPPER "flockish_eavesdropper"
 /// Trait given to items to indicate if they're valid for radiodive transport
 #define TRAIT_FLOCKISH_ITEM "flockish_item"
+/// Gets additional adrenaline (determination) when sustaining wounds
+#define TRAIT_MORE_ADRENALINE "more_adrenaline"
 
 // END TRAIT DEFINES
